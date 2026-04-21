@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Evento Ficticio 2026</title>
+  <!-- TailwindCSS -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body class="bg-gray-100 text-gray-800">
+
+  <!-- Hero -->
+ <!-- Hero -->
+<section class="bg-cover bg-center text-center py-32" style="background-image: url('img/banner.jpg');">
+  <h1 class="text-5xl font-bold text-red-600">Evento Ficticio 2026</h1>
+  <p class="mt-4 text-xl text-blue-300">Únete a nosotros para una experiencia inolvidable</p>
+  <a href="#registro" class="mt-6 inline-block bg-blue-600 hover:bg-blue-700 text-white px-6 py-3 rounded-lg text-lg">Inscribirse Ahora</a>
+</section>
+
+
+  <!-- Detalles -->
+  <section class="container mx-auto my-12 px-6">
+    <div class="grid md:grid-cols-2 gap-8">
+      <div>
+        <h2 class="text-2xl font-semibold mb-4">Detalles del Evento</h2>
+        <p>
+          📅 Fecha: 15 de Mayo de 2026 <br>
+          📍 Lugar: Centro de Convenciones La Paz <br>
+          🎤 Conferencias, talleres y networking con expertos.
+        </p>
+      </div>
+      <div>
+        <div class="bg-blue-100 border-l-4 border-blue-500 text-blue-700 p-4 rounded">
+          ¡Cupos limitados! Regístrate cuanto antes.
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Formulario -->
+  <section id="registro" class="container mx-auto my-12 px-6">
+    <div class="bg-white shadow-lg rounded-lg p-8">
+      <h2 class="text-2xl font-semibold mb-6">Formulario de Inscripción</h2>
+      <form>
+        <div class="mb-4">
+          <label for="nombre" class="block text-sm font-medium">Nombre completo</label>
+          <input type="text" id="nombre" class="mt-1 block w-full border-gray-300 rounded-md shadow-sm focus:ring-blue-500 focus:border-blue-500" required>
+        </div>
+        <div class="mb-4">
+          <label for="email" class="block text-sm font-medium">Correo electrónico</label>
+          <input type="email" id="email" class="mt-1 block w-full border-gray-300 rounded-md shadow-sm focus:ring-blue-500 focus:border-blue-500" required>
+        </div>
+        <div class="mb-4">
+          <label for="telefono" class="block text-sm font-medium">Teléfono</label>
+          <input type="tel" id="telefono" class="mt-1 block w-full border-gray-300 rounded-md shadow-sm focus:ring-blue-500 focus:border-blue-500">
+        </div>
+        <div class="mb-4">
+          <label for="categoria" class="block text-sm font-medium">Categoría de participación</label>
+          <select id="categoria" class="mt-1 block w-full border-gray-300 rounded-md shadow-sm focus:ring-blue-500 focus:border-blue-500" required>
+            <option value="">Selecciona una opción</option>
+            <option value="estudiante">Estudiante</option>
+            <option value="profesional">Profesional</option>
+            <option value="empresa">Empresa</option>
+          </select>
+        </div>
+        <button type="submit" class="w-full bg-green-600 hover:bg-green-700 text-white py-2 px-4 rounded-md">Enviar inscripción</button>
+      </form>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="bg-gray-900 text-white text-center py-6 mt-12">
+    <p>&copy; 2026 Evento Ficticio | Todos los derechos reservados</p>
+  </footer>
+
+  <script src="js/script.js"></script>
+</body>
+</html>
+
+css
+
+body {
+  background: #f8f9fa;
+}
+
+.hero {
+  background: url('../img/banner.jpg') center/cover no-repeat;
+  color: white;
+  text-align: center;
+  padding: 100px 20px;
+}
+
+.hero h1 {
+  font-size: 3rem;
+  font-weight: bold;
+}
+
+.hero p {
+  font-size: 1.2rem;
+}
+
+.form-section {
+  background: white;
+  padding: 40px;
+  border-radius: 8px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+
+script
+document.querySelector("form").addEventListener("submit", function(e) {
+  e.preventDefault();
+  alert("¡Gracias por inscribirte! Te contactaremos pronto.");
+});
+
+
